@@ -1,10 +1,12 @@
 # FUENTE DE DATOS
 
 MITECO
+
 Los datos con relación a los contaminantes utilizados para esta investigación fueron obtenidas a través de la página de ministerio para la transición ecológica y el reto demográfico de España (https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/historico_calidad_aire.html). Se utilizaron sólo mediciones tomadas por estaciones meteorológicas en Madrid, España entre 2022 y 2023.
 
 Para concatenar todos los se uso el script "", el cual dio como resultado el archivo "".
 
 METEOSTAT
+
 Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat: https://dev.meteostat.net/api/point/hourly.html#endpoint. En donde se utilizaron los datos obtenidos por 5 estaciones de medición de contaminantes atmosféricos en el área de Madrid, España entre 2022 y 2023.
 
