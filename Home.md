@@ -8,5 +8,5 @@ Para concatenar todos los se uso el script "", el cual dio como resultado el arc
 
 METEOSTAT
 
-Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat: https://dev.meteostat.net/api/point/hourly.html#endpoint. En donde se utilizaron los datos obtenidos por 5 estaciones de medición de contaminantes atmosféricos en el área de Madrid, España entre 2022 y 2023.
+Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat: https://dev.meteostat.net/api/point/hourly.html endpoint. En donde se utilizaron los datos obtenidos por 5 estaciones de medición de contaminantes atmosféricos en el área de Madrid, España entre 2022 y 2023. El script para hacer estadas llamadas API "datos_meteorológicos_madrid_ 2022-2023.ipynb" y concatenar el Excel, tanto como el Excel resultante "datos_madrid_2022_2023_meteostat.csv" se encuentran en este repositorio.
 
