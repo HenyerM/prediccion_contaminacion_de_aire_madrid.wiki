@@ -4,9 +4,12 @@ MITECO
 
 Los datos con relación a los contaminantes utilizados para esta investigación fueron obtenidas a través de la página de ministerio para la transición ecológica y el reto demográfico de España (https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/historico_calidad_aire.html). Se utilizaron sólo mediciones tomadas por estaciones meteorológicas en Madrid, España entre 2022 y 2023.
 
-Para concatenar todos los se uso el script "datos_contaminantes_2022_2023_miteco", el cual dio como resultado el archivo "".
+Para concatenar todos los se uso el script "datos_contaminantes_2022_2023_miteco.ipynb", el cual dio como resultado los archivos "contaminantes_2022" y "contaminantes_2023".
 
 METEOSTAT
 
 Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat: https://dev.meteostat.net/api/point/hourly.html endpoint. En donde se utilizaron los datos obtenidos por 5 estaciones de medición de contaminantes atmosféricos en el área de Madrid, España entre 2022 y 2023. El script para hacer estadas llamadas API "datos_meteorológicos_madrid_ 2022-2023.ipynb" y concatenar el Excel, tanto como el Excel resultante "datos_madrid_2022_2023_meteostat.csv" se encuentran en este repositorio.
+
+Consolidación y limpieza de los datos:
+Para concatenar y unir todos los Excels, así como para limpiar los datos, se utilizó el script "creacion_dataset_contaminantes_meteorologicos", con el cual se obtuvo el dataset final para usar en nuestros modelos de Machine Learning: "dataset_contaminantes_meteorologicos.csv"
 
