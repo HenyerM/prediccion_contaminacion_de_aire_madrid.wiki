@@ -13,3 +13,4 @@ Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat:
 Consolidación y limpieza de los datos:
 Para concatenar y unir todos los Excels, así como para limpiar los datos, se utilizó el script "creacion_dataset_contaminantes_meteorologicos", con el cual se obtuvo el dataset final para usar en nuestros modelos de Machine Learning: "dataset_contaminantes_meteorologicos.csv"
 
+Posteriormente, se aplicaron distintos modelos de Mahcine Learning en el notebook llamado "Predicción_de_contaminación_de_aire_Madrid_2022_2023". Sin embargo, con motivo de comparación, luego se trataron los outliers en los datos usando el notebook "creacion_dataset_contaminantes_meteorologicos_datos_tratados.pynb", para finalmente aplicar los mismos modelos en el notebook "Predicción_de_contaminación_de_aire_Madrid_2022_2023_datos_tratados".
