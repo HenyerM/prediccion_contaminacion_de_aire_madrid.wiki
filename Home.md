@@ -7,7 +7,9 @@ Los datos con relación a los contaminantes utilizados para esta investigación 
 https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2022.html
 https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2023.html
 
-Para concatenar todos los se uso el notebook "datos_contaminantes_2022_2023_miteco.ipynb", usando como datos de entrada los archivos descargados de los links mostrados anteriormente. Esto dio como resultado los archivos "contaminantes_2022" y "contaminantes_2023".
+Estos links permiten descargar carpetas con archivos csv con distintos contaminantes en distintos años. Para esta investigación sólo usamos las siguientes: PM₂.₅, PM₁₀, NO₂, SO₂, CO y O₃.
+
+Para concatenar todos la data de los contaminantes por año, se uso el notebook "datos_contaminantes_2022_2023_miteco.ipynb", usando como datos de entrada los archivos descargados de los links mostrados anteriormente. Esto dio como resultado los archivos "contaminantes_2022" y "contaminantes_2023".
 
 METEOSTAT
 
