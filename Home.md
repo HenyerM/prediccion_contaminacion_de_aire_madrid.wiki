@@ -15,7 +15,9 @@ METEOSTAT
 
 Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat: https://dev.meteostat.net/api/point/hourly.html endpoint. En donde se utilizaron los datos obtenidos por 5 estaciones de medición de contaminantes atmosféricos en el área de Madrid, España entre 2022 y 2023. El notebook para hacer estadas llamadas API "datos_meteorológicos_madrid_ 2022-2023.ipynb" y concatenar el Excel, tanto como el Excel resultante "datos_madrid_2022_2023_meteostat.csv" se encuentran en este repositorio.
 
-Consolidación y limpieza de los datos:
-Para concatenar y unir todos los Excels, así como para limpiar los datos, se utilizó el script "creacion_dataset_contaminantes_meteorologicos", con el cual se obtuvo el dataset final para usar en nuestros modelos de Machine Learning: "dataset_contaminantes_meteorologicos.csv"
+Es muy importante resaltar que para esta llamada API se tuvo que pagar una subscrición debido a que había un límite de API calls disponibles y se necesitaron realizar varias calls para llegar a tener el resultado final.
 
-Posteriormente, se aplicaron distintos modelos de Mahcine Learning en el notebook llamado "Predicción_de_contaminación_de_aire_Madrid_2022_2023". Sin embargo, con motivo de comparación, luego se trataron los outliers en los datos usando el notebook "creacion_dataset_contaminantes_meteorologicos_datos_tratados.pynb", para finalmente aplicar los mismos modelos en el notebook "Predicción_de_contaminación_de_aire_Madrid_2022_2023_datos_tratados".
+Consolidación y limpieza de los datos:
+Para concatenar y unir todos los Excels, así como para limpiar los datos, se utilizaron los scripts "creacion_dataset_contaminantes_meteorologicos" y "creacion_dataset_contaminantes_meteorologicos_datos_tratados" con los cuales se obtuvieron los datasets finales para usar en nuestros modelos: "dataset_contaminantes_meteorologicos.csv" y "dataset_tratado_contaminantes_meteorologicos.csv"
+
+Finalmente, por motivos de comparación, se aplicaron distintos modelos en los notebook llamados "Predicción_de_contaminación_de_aire_Madrid_2022_2023" y "Predicción_de_contaminación_de_aire_Madrid_2022_2023_datos_tratados".
