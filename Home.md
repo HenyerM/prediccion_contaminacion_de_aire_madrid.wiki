@@ -2,7 +2,10 @@
 
 MITECO
 
-Los datos con relación a los contaminantes utilizados para esta investigación fueron obtenidas a través de la página de ministerio para la transición ecológica y el reto demográfico de España (https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/historico_calidad_aire.html). Se utilizaron sólo mediciones tomadas por estaciones meteorológicas en Madrid, España entre 2022 y 2023.
+Los datos con relación a los contaminantes utilizados para esta investigación fueron obtenidas a través de la página de ministerio para la transición ecológica y el reto demográfico de España.. Se utilizaron sólo mediciones tomadas por estaciones meteorológicas en Madrid, España entre 2022 y 2023:
+
+https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2022.html
+https://www.miteco.gob.es/es/calidad-y-evaluacion-ambiental/temas/atmosfera-y-calidad-del-aire/evaluacion-y-datos-de-calidad-del-aire/datos/datos-oficiales-2023.html
 
 Para concatenar todos los se uso el notebook "datos_contaminantes_2022_2023_miteco.ipynb", el cual dio como resultado los archivos "contaminantes_2022" y "contaminantes_2023".
 
