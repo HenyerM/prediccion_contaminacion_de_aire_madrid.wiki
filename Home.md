@@ -1,4 +1,4 @@
-# FUENTE DE DATOS
+# USO DE LOS NOTEBOOKS EN ESTE TRABAJO DE INVESTIGACIÓN
 
 MITECO
 
@@ -17,7 +17,8 @@ Los datos meteorológicos se obtuvieron usando API Calls a través de Meteostat:
 
 Es muy importante resaltar que para el uso de esta API, se debe registrar en la página de METEOSTAT (https://dev.meteostat.net/api/) para así generar un key y token necesarios para realizar llamadas APi y poder obtener los datos. Así mismo se tuvo que pagar una subscripción debido a que había un número muy bajo disponible de llamadas API gratis al mes y se necesitaron realizar varias llamadas para llegar a tener el resultado final.
 
-Consolidación y limpieza de los datos:
+CONSOLIDACIÓN DE DATOS Y EXPERIMENTACIÓN
+
 Para concatenar y unir todos los Excels, así como para limpiar los datos, se utilizaron los scripts "creacion_dataset_contaminantes_meteorologicos" y "creacion_dataset_contaminantes_meteorologicos_datos_tratados" con los cuales se obtuvieron los datasets finales para usar en nuestros modelos: "dataset_contaminantes_meteorologicos.csv" y "dataset_tratado_contaminantes_meteorologicos.csv"
 
 Finalmente, por motivos de comparación, se aplicaron distintos modelos en los notebook llamados "Predicción_de_contaminación_de_aire_Madrid_2022_2023" y "Predicción_de_contaminación_de_aire_Madrid_2022_2023_datos_tratados".
